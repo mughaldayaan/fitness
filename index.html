@@ -1,0 +1,1368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Website Template</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<style>
+    .header-top {
+      background-color:#0C1844;
+      border-bottom: 1px solid #eee;
+    }
+
+    .navbar-brand img {
+      width: 50px;
+      height: 50px;
+    }
+
+    .navbar-brand h1 {
+      display: inline-block;
+      font-size: 28px;
+      font-weight: 700;
+      margin-left: 10px;
+      color: #222;
+    }
+
+    .topbar {
+      background-color:#0C1844;
+    }
+
+    .topbar a {
+      text-decoration: none;
+      color: #6c757d;
+    }
+
+    .dayaan3 {
+      background-color: #f44336;
+      color: #fff;
+      border: none;
+      transition: all 0.3s;
+    }
+
+    .dayaan3:hover {
+      background-color: #d32f2f;
+    }
+
+    /* Responsive Tweaks */
+    @media (max-width: 992px) {
+      .topbar {
+        display: none;
+      }
+
+      .navbar {
+        padding: 10px;
+      }
+
+      .btn-search, .btn.dayaan3 {
+        display: none;
+      }
+
+      .navbar-collapse {
+        background: #fff;
+        border-top: 1px solid #eee;
+        padding: 15px;
+      }
+
+      .navbar-nav .nav-link {
+        padding: 10px;
+        text-align: center;
+      }
+    }
+
+
+
+
+     #heroslider .carousel-item {
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 100vh;
+      position: relative;
+      color: white;
+    }
+
+    #heroslider .container {
+      z-index: 2;
+    }
+
+    #heroslider .carousel-item::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.4); /* dark overlay for text visibility */
+      z-index: 1;
+    }
+
+    #heroslider h1, #heroslider h4, #heroslider p, #heroslider button {
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Buttons */
+    #heroslider .btn {
+      transform: skewX(15deg);
+      border: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    #heroslider .btn:hover {
+      opacity: 0.9;
+      transform: skewX(15deg) scale(1.05);
+    }
+
+    #heroslider .btn-primary-custom {
+      background-color: #0C1844;
+      color: #C80036;
+    }
+
+    #heroslider .btn-danger-custom {
+      background-color: #C80036;
+      color: bisque;
+    }
+
+    /* Carousel Controls */
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+      background-color: rgba(0, 0, 0, 0.5);
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 992px) {
+      #heroslider .carousel-item {
+        height: 80vh;
+      }
+
+      #heroslider h1 {
+        font-size: 2rem;
+      }
+
+      #heroslider h4 {
+        font-size: 1rem;
+      }
+
+      #heroslider p {
+        font-size: 0.9rem;
+      }
+
+      #heroslider .btn {
+        padding: 10px 16px;
+        font-size: 0.9rem;
+      }
+    }
+
+    @media (max-width: 576px) {
+      #heroslider .carousel-item {
+        height: 70vh;
+      }
+
+      #heroslider h1 {
+        font-size: 1.6rem;
+      }
+
+      #heroslider h4 {
+        font-size: 0.9rem;
+      }
+
+      #heroslider p {
+        font-size: 0.8rem;
+      }
+
+      #heroslider .btn {
+        display: block;
+        width: 100%;
+        margin-top: 1rem;
+      }
+    }
+
+
+    .main-container {
+      background: url('background.PNG') center/cover no-repeat;
+      min-height: 100vh;
+      color: white;
+      position: relative;
+    }
+
+    .main-container h3 {
+      color: #C80036;
+    }
+
+    .main-container .sub-heading {
+      color: white;
+    }
+
+    /* Buttons */
+    .main-container .btn-custom-red {
+      background-color: #C80036;
+      color: white;
+      font-weight: bold;
+      transform: skewX(15deg);
+      transition: all 0.3s ease;
+    }
+
+    .main-container .btn-custom-red:hover {
+      background-color: #A0002B;
+    }
+
+    .main-container .btn-custom-white {
+      background-color: white;
+      color: #0C1844;
+      font-weight: bold;
+      transform: skewX(15deg);
+      transition: all 0.3s ease;
+    }
+
+    .main-container .btn-custom-white:hover {
+      background-color: #f1f1f1;
+      color: #C80036;
+    }
+
+    .main-container img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Responsive Styling */
+    @media (max-width: 992px) {
+      .main-container {
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      .main-container h3.display-5 {
+        font-size: 1.8rem;
+      }
+
+      .main-container p {
+        font-size: 0.95rem;
+      }
+
+      .main-container .btn {
+        margin: 10px 5px;
+      }
+
+      .main-container img {
+        margin-top: 30px;
+      }
+
+      .appointment-row {
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .main-container h3.display-5 {
+        font-size: 1.5rem;
+      }
+
+      .main-container p {
+        font-size: 0.85rem;
+      }
+
+      .main-container img {
+        margin-top: 20px;
+      }
+    }
+
+
+
+    
+@media (max-width: 992px) {
+  .display-5 {
+    font-size: 2rem;
+  }
+  .card img {
+    height: auto;
+  }
+  .card {
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-container {
+    padding: 1rem;
+  }
+  .card {
+    margin: 0 auto;
+  }
+  .carousel-inner .row {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 576px) {
+  h1.display-5 {
+    font-size: 1.5rem;
+  }
+  p {
+    font-size: 0.9rem;
+  }
+  .btn {
+    font-size: 0.85rem;
+  }
+}
+
+
+.trainer-card {
+  background-color: #C80036;
+  border-radius: 15px;
+  overflow: hidden;
+  transform: skewX(-3deg);
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+}
+
+.trainer-card:hover {
+  transform: skewX(0deg) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.trainer-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.trainer-card .card-body {
+  transform: skewX(3deg);
+  padding: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .trainer-card img {
+    height: 200px;
+  }
+
+  .trainer-card h4 {
+    font-size: 1.3rem;
+  }
+
+  .trainer-card p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .trainer-card {
+    transform: none;
+  }
+
+  .trainer-card .card-body {
+    transform: none;
+  }
+}
+
+
+
+.testimonial-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 4px solid #C80036;
+  transition: transform 0.4s ease;
+}
+
+.testimonial-img:hover {
+  transform: scale(1.1);
+}
+
+.carousel-item p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #f5f5f5;
+}
+
+.carousel-item h3 {
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .testimonial-img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .carousel-item p {
+    font-size: 0.95rem;
+  }
+
+  .carousel-item h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .main-container {
+    background-size: cover;
+    min-height: auto;
+    padding-bottom: 40px;
+  }
+
+  .carousel-item p {
+    padding: 0 10px;
+  }
+}
+
+
+
+  </style>
+
+
+<body>  
+  <div class="container-fluid header-top">
+    <!-- Top Bar -->
+    <div class="container py-2 d-none d-lg-block">
+      <div class="row align-items-center">
+        <div class="col-lg-8 text-lg-start">
+          <div class="d-flex flex-wrap">
+            <div class="me-4">
+              <img src="message.PNG" alt="mail">
+              <a href="example@gmail.com" style="color:#C80036;">example@gmail.com</a>
+             
+            </div>
+            <div>
+              <img src="clock.PNG" alt="time">
+              <span class="text-small ms-2" style="color: #C80036;">Mon - Sat: 8.00 am - 7.00 pm</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 text-lg-end">
+          <div class="d-flex justify-content-end align-items-center">
+            <a href="#" class=" me-2" style="color: #C80036;" >Login</a> /
+            <a href="#" class=" ms-2 me-3" style="color: #C80036;">Register</a>
+            <img src="facebook.PNG" alt="fb" width="100">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg  shadow-sm" style="background-color: #0C1844;">
+      <div class="container">
+        <a href="#" class="navbar-brand d-flex align-items-center">
+          <img src="logo.PNG" alt="Logo">
+          <h1 style="color: #C80036;">Fitness</h1>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarCollapse" style="background-color: wheat; ;">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a href="index.html" class="nav-link active ">Home</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+            <li class="nav-item"><a href="course.html" class="nav-link">Courses</a></li>
+            <li class="nav-item"><a href="blog.html" class="nav-link">Blogs</a></li>
+
+            <li class="nav-item dropdown">
+              <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+              <ul class="dropdown-menu">
+                <li><a href="feature.html" class="dropdown-item">Our Features</a></li>
+                <li><a href="team.html" class="dropdown-item">Our Team</a></li>
+                <li><a href="testimonial.html" class="dropdown-item">Testimonial</a></li>
+                <li><a href="404.html" class="dropdown-item">404 Page</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+
+          <div class="d-none d-lg-flex align-items-center ms-4">
+            <button class="btn btn-sm dayaan3 me-3" style="background-color: #C80036;">
+              <img src="Search.PNG" alt="search" width="18">
+            </button>
+            <a href="#" class="btn dayaan3 py-1 px-4 me-4" style="background-color:#C80036;">Get Quote</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+                               <!-- part 1 -->
+ <!-- Hero Slider -->
+  <div id="heroslider" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500">
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active" style="background-image: url('fitness1.PNG');">
+        <div class="d-flex align-items-center h-100">
+          <div class="container text-start">
+            <h4 class="fw-bold text-uppercase" style="color: #C80036;">Welcome to our fitness center</h4>
+            <h1 class="fw-bold text-uppercase display-3 mt-3">The best gym center</h1>
+            <h1 class="fw-bold text-uppercase display-3 mt-3">is now in your city</h1>
+            <p class="mt-4 fw-semibold">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos doloribus?<br>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <div class="mt-5">
+              <button class="btn btn-primary-custom p-3 me-3">
+                <img src="youtube.PNG" alt="video" class="me-2" width="24">Watch Video
+              </button>
+              <button class="btn btn-danger-custom p-3">Learn More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item" style="background-image: url('fitness2.PNG');">
+        <div class="d-flex align-items-center h-100">
+          <div class="container text-start">
+            <h4 class="fw-bold text-uppercase" style="color: #C80036;">Welcome to our fitness center</h4>
+            <h1 class="fw-bold text-uppercase display-3 mt-3">The best gym center</h1>
+            <h1 class="fw-bold text-uppercase display-3 mt-3">is now in your city</h1>
+            <p class="mt-4 fw-semibold">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos doloribus?<br>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <div class="mt-5">
+              <button class="btn btn-primary-custom p-3 me-3">
+                <img src="youtube.PNG" alt="video" class="me-2" width="24">Watch Video
+              </button>
+              <button class="btn btn-danger-custom p-3">Learn More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item" style="background-image: url('fitness3.PNG');">
+        <div class="d-flex align-items-center h-100">
+          <div class="container text-start">
+            <h4 class="fw-bold text-uppercase" style="color: #C80036;">Welcome to our fitness center</h4>
+            <h1 class="fw-bold text-uppercase display-3 mt-3">The best gym center</h1>
+            <h1 class="fw-bold text-uppercase display-3 mt-3">is now in your city</h1>
+            <p class="mt-4 fw-semibold">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos doloribus?<br>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <div class="mt-5">
+              <button class="btn btn-primary-custom p-3 me-3">
+                <img src="youtube.PNG" alt="video" class="me-2" width="24">Watch Video
+              </button>
+              <button class="btn btn-danger-custom p-3">Learn More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Carousel Controls -->
+    <!-- <button class="carousel-control-prev" type="button" data-bs-target="#heroslider" data-bs-slide="prev"> -->
+      <!-- <span class="carousel-control-prev-icon"></span> -->
+    <!-- </button> -->
+    <!-- <button class="carousel-control-next" type="button" data-bs-target="#heroslider" data-bs-slide="next"> -->
+      <!-- <span class="carousel-control-next-icon"></span> -->
+    <!-- </button> -->
+</div>
+   
+
+    <!-- part 2 -->
+     <div class="main-container d-flex align-items-center">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        
+        <!-- Left Content -->
+        <div class="col-lg-6 col-md-12 mb-5 mb-lg-0">
+          <h3 class="text-uppercase fw-bold mb-3">About Fitness Center</h3>
+          <h3 class="fw-bold display-5 sub-heading mb-4">
+            We are the best at <br>
+            fulfilling your potential <br>
+            and achieving your goals.
+          </h3>
+
+          <p class="fw-bold text-info mb-4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus elit amet sequi incidunt distinctio.
+          </p>
+
+          <!-- Buttons -->
+          <div class="mb-4">
+            <button class="btn btn-custom-red me-2">Our Mission</button>
+            <button class="btn btn-custom-white me-2">Our Vision</button>
+            <button class="btn btn-custom-white">Our Goal</button>
+          </div>
+
+          <hr class="text-white">
+
+          <!-- Inner Content -->
+          <div class="d-flex align-items-start mt-4">
+            <img src="ufo.PNG" alt="Not Found" class="me-3" width="80">
+            <p class="fw-bold text-white mb-0">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus consectetur atque ad aliquid deserunt
+              dignissimos voluptas dolor perferendis iusto nihil.
+            </p>
+          </div>
+
+          <hr class="text-white mt-4">
+
+          <!-- Call Section -->
+          <div class="row align-items-center appointment-row mt-4">
+            <div class="col-md-6 mb-3 mb-md-0">
+              <button class="btn btn-custom-red p-3">Make Appointment</button>
+            </div>
+
+            <div class="col-md-2 mb-3 mb-md-0">
+              <button class="btn" style="background:white;">
+                <img src="phone.PNG" alt="Phone Icon" width="30">
+              </button>
+            </div>
+
+            <div class="col-md-4">
+              <p class="fw-bold text-white mb-0">
+                Call Our Experts<br>
+                Free: +0123 456 7890
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="col-lg-6 col-md-12 text-center">
+          <img src="physical.png" alt="Fitness Image" class="img-fluid rounded-3 shadow-lg">
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+    <!-- part3 -->
+    <div class="main-container"
+    style="background: url('background2.PNG'); background-repeat: no-repeat; background-size: cover; background-position: center; min-height: 130vh;">
+    <div class="container py-5">
+        <div class="row align-items-center">
+
+            <!-- LEFT COLUMN -->
+            <div class="col-lg-6 col-md-12 text-md-center text-lg-start mb-5 mb-lg-0">
+                <h3 class="text-uppercase fw-bold" style="color: #C80036;">Fitness Goal</h3>
+                <h3 class="fw-bold display-5 mb-4" style="color: #0C1844;">Complete your <br>
+                    possibilities, Achieve <br> Your Fitness Goals.</h3>
+
+                <!-- CARD 1 -->
+                <div class="card shadow-sm border-0 mb-3 mx-auto mx-lg-0"
+                    style="transform: skewX(10deg); background-color: rgba(175, 222, 228, 0.9); max-width: 450px;">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-3">
+                            <img src="icon1.PNG" class="img-fluid ms-3 mt-3" alt="Not found"
+                                style="transform: skewX(-10deg);">
+                        </div>
+                        <div class="col-9">
+                            <div class="card-body p-2">
+                                <h5 class="fw-bold" style="color: #0C1844;">Free Fitness Training</h5>
+                                <p class="fw-bold text-white mb-0" style="font-size: 0.9rem;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="card shadow-sm border-0 mb-4 mx-auto mx-lg-0"
+                    style="transform: skewX(10deg); background-color: rgba(175, 222, 228, 0.9); max-width: 450px;">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-3">
+                            <img src="icon2.PNG" class="img-fluid ms-3 mt-3" alt="Not found"
+                                style="transform: skewX(-10deg);">
+                        </div>
+                        <div class="col-9">
+                            <div class="card-body p-2">
+                                <h5 class="fw-bold" style="color: #0C1844;">Cardio and Strength</h5>
+                                <p class="fw-bold text-white mb-0" style="font-size: 0.9rem;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BUTTON -->
+                <button class="btn fw-bold px-4 py-3"
+                    style="background-color: #c80036; color: white; transform: skewX(10deg);">
+                    Read Details
+                </button>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="col-lg-6 col-md-12 text-center">
+                <img src="physical2.png" class="img-fluid mt-4" alt="Not Found" style="max-width: 90%;">
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+    <!-- part4 -->
+    <div class="main-container py-5">
+    <div class="container">
+
+        <!-- Title Section -->
+        <div class="text-center mb-5">
+            <h4 class="fw-bold" style="color: #C80036;">Why Choose Us?</h4>
+            <h1 class="fw-bold display-5" style="color: #0C1844;">Check Out Our Highlights Below</h1>
+            <p class="fw-bold mt-3" style="color: lightgray;">
+                Lorem fit is very humble person for us ipsum dolor sit amet consectetur adipisicing elit. <br>
+                Veritatis sapiente nobis odio laborum, voluptates doloremque modi temporibus earum aperiam at voluptate vel illum?
+            </p>
+        </div>
+
+        <!-- Carousel -->
+        <div id="heroslider" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500">
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="row justify-content-center g-4">
+                        <!-- Card 1 -->
+                        <div class="col-lg-3 col-md-5 col-sm-8">
+                            <div class="card border-0 shadow-sm text-center p-3"
+                                style="transform: skewX(-3deg); background-color: #f9f9f9;">
+                                <img src="card1.jpg" class="img-fluid rounded" alt="Not Found">
+                                <h4 class="mt-3 fw-bold" style="color: #0C1844;">Get In The Groove</h4>
+                                <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                <button class="btn fw-bold" style="background-color: #C80036; color: white;">Read More</button>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="col-lg-3 col-md-5 col-sm-8">
+                            <div class="card border-0 shadow-sm text-center p-3"
+                                style="transform: skewX(-3deg); background-color: #f9f9f9;">
+                                <img src="card2.jpg" class="img-fluid rounded" alt="Not Found">
+                                <h4 class="mt-3 fw-bold" style="color: #0C1844;">It's More Than A Game</h4>
+                                <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                <button class="btn fw-bold" style="background-color: #C80036; color: white;">Read More</button>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="col-lg-3 col-md-5 col-sm-8">
+                            <div class="card border-0 shadow-sm text-center p-3"
+                                style="transform: skewX(-3deg); background-color: #f9f9f9;">
+                                <img src="card3.jpg" class="img-fluid rounded" alt="Not Found">
+                                <h4 class="mt-3 fw-bold" style="color: #0C1844;">Get Fit, Don’t Quit</h4>
+                                <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                <button class="btn fw-bold" style="background-color: #C80036; color: white;">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="row justify-content-center g-4">
+                        <!-- Card 4 -->
+                        <div class="col-lg-3 col-md-5 col-sm-8">
+                            <div class="card border-0 shadow-sm text-center p-3"
+                                style="transform: skewX(3deg); background-color: #f9f9f9;">
+                                <img src="card4.jpg" class="img-fluid rounded" alt="Not Found">
+                                <h4 class="mt-3 fw-bold" style="color: #0C1844;">Work Your Butt Off</h4>
+                                <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                <button class="btn fw-bold" style="background-color: #C80036; color: white;">Read More</button>
+                            </div>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="col-lg-3 col-md-5 col-sm-8">
+                            <div class="card border-0 shadow-sm text-center p-3"
+                                style="transform: skewX(3deg); background-color: #f9f9f9;">
+                                <img src="card5.PNG" class="img-fluid rounded" alt="Not Found">
+                                <h4 class="mt-3 fw-bold" style="color: #0C1844;">Stay Strong</h4>
+                                <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                <button class="btn fw-bold" style="background-color: #C80036; color: white;">Read More</button>
+                            </div>
+                        </div>
+                        <!-- Card 6 -->
+                        <div class="col-lg-3 col-md-5 col-sm-8">
+                            <div class="card border-0 shadow-sm text-center p-3"
+                                style="transform: skewX(3deg); background-color: #f9f9f9;">
+                                <img src="card6.PNG" class="img-fluid rounded" alt="Not Found">
+                                <h4 class="mt-3 fw-bold" style="color: #0C1844;">Push Your Limits</h4>
+                                <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                <button class="btn fw-bold" style="background-color: #C80036; color: white;">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Carousel Controls
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroslider" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroslider" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+            </button> -->
+        </div>
+    </div>
+</div> 
+
+
+
+    <!-- part5 -->
+   <div class="main-container  py-5"
+    style="background: url('background3.PNG'); background-repeat: no-repeat; background-position: center; background-size: cover;">
+
+    <div class="container">
+
+        <!-- Title Section -->
+        <div class="text-center mb-5">
+            <h4 class="fw-bold" style="color: #C80036;">Our Courses</h4>
+            <h1 class="fw-bold text-white display-5">Check Out Our Highlights Below</h1>
+            <p class="fw-bold text-white mt-3">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur adipisci facilis cupiditate recusandae.
+                <br> Aperiam temporibus corporis itaque quis facere, numquam ad culpa deserunt sint dolorem.
+            </p>
+        </div>
+
+        <!-- Courses Grid -->
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="card shadow border-0" style="background-color: lightblue; transform: skewX(3deg);">
+                    <div class="courses-item-inner p-4">
+                        <div class="d-flex justify-content-between mb-4">
+                            <div class="courses-icon-img p-3">
+                                <img src="icon3.PNG" class="img-fluid" alt="">
+                            </div>
+                            <div class="data-info">
+                                <div class="courses-trainer d-flex align-items-center mb-1">
+                                    <img src="client1.PNG" class="img-fluid me-2" style="width: 25px; height: 25px;" alt="">
+                                    <p class="mb-0">Paul Flavius</p>
+                                </div>
+                                <p class="mb-1">Date: Saturday</p>
+                                <p class="mb-0">Time: 06.00 - 07.00</p>
+                            </div>
+                        </div>
+                        <h5 class="fw-bold" style="color: #0C1844;">Gym Fitness Class</h5>
+                        <p class="fw-bold text-dark mt-3">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque tempora illo placeat.
+                        </p>
+                        <button class="btn text-white fw-bold px-4" style="background-color: #C80036;">Read More</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="card shadow border-0" style="background-color: lightblue; transform: skewX(3deg);">
+                    <div class="courses-item-inner p-4">
+                        <div class="d-flex justify-content-between mb-4">
+                            <div class="courses-icon-img p-3">
+                                <img src="icon3.PNG" class="img-fluid" alt="">
+                            </div>
+                            <div class="data-info">
+                                <div class="courses-trainer d-flex align-items-center mb-1">
+                                    <img src="client1.PNG" class="img-fluid me-2" style="width: 25px; height: 25px;" alt="">
+                                    <p class="mb-0">Paul Flavius</p>
+                                </div>
+                                <p class="mb-1">Date: Saturday</p>
+                                <p class="mb-0">Time: 06.00 - 07.00</p>
+                            </div>
+                        </div>
+                        <h5 class="fw-bold" style="color: #0C1844;">Power Lifting Class</h5>
+                        <p class="fw-bold text-dark mt-3">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque tempora illo placeat.
+                        </p>
+                        <button class="btn text-white fw-bold px-4" style="background-color: #C80036;">Read More</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="card shadow border-0" style="background-color: lightblue; transform: skewX(3deg);">
+                    <div class="courses-item-inner p-4">
+                        <div class="d-flex justify-content-between mb-4">
+                            <div class="courses-icon-img p-3">
+                                <img src="icon4.PNG" class="img-fluid" alt="">
+                            </div>
+                            <div class="data-info">
+                                <div class="courses-trainer d-flex align-items-center mb-1">
+                                    <img src="client1.PNG" class="img-fluid me-2" style="width: 25px; height: 25px;" alt="">
+                                    <p class="mb-0">Paul Flavius</p>
+                                </div>
+                                <p class="mb-1">Date: Saturday</p>
+                                <p class="mb-0">Time: 06.00 - 07.00</p>
+                            </div>
+                        </div>
+                        <h5 class="fw-bold" style="color: #0C1844;">Body Building Class</h5>
+                        <p class="fw-bold text-dark mt-3">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque tempora illo placeat.
+                        </p>
+                        <button class="btn text-white fw-bold px-4" style="background-color: #C80036;">Read More</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="card shadow border-0" style="background-color: lightblue; transform: skewX(3deg);">
+                    <div class="courses-item-inner p-4">
+                        <div class="d-flex justify-content-between mb-4">
+                            <div class="courses-icon-img p-3">
+                                <img src="icon5.PNG" class="img-fluid" alt="">
+                            </div>
+                            <div class="data-info">
+                                <div class="courses-trainer d-flex align-items-center mb-1">
+                                    <img src="client1.PNG" class="img-fluid me-2" style="width: 25px; height: 25px;" alt="">
+                                    <p class="mb-0">Paul Flavius</p>
+                                </div>
+                                <p class="mb-1">Date: Saturday</p>
+                                <p class="mb-0">Time: 06.00 - 07.00</p>
+                            </div>
+                        </div>
+                        <h5 class="fw-bold" style="color: #0C1844;">Power Lifting Class</h5>
+                        <p class="fw-bold text-dark mt-3">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque tempora illo placeat.
+                        </p>
+                        <button class="btn text-white fw-bold px-4" style="background-color: #C80036;">Read More</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="card shadow border-0" style="background-color: lightblue; transform: skewX(3deg);">
+                    <div class="courses-item-inner p-4">
+                        <div class="d-flex justify-content-between mb-4">
+                            <div class="courses-icon-img p-3">
+                                <img src="icon6.PNG" class="img-fluid" alt="">
+                            </div>
+                            <div class="data-info">
+                                <div class="courses-trainer d-flex align-items-center mb-1">
+                                    <img src="client1.PNG" class="img-fluid me-2" style="width: 25px; height: 25px;" alt="">
+                                    <p class="mb-0">Paul Flavius</p>
+                                </div>
+                                <p class="mb-1">Date: Saturday</p>
+                                <p class="mb-0">Time: 06.00 - 07.00</p>
+                            </div>
+                        </div>
+                        <h5 class="fw-bold" style="color: #0C1844;">Crossfit Training</h5>
+                        <p class="fw-bold text-dark mt-3">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque tempora illo placeat.
+                        </p>
+                        <button class="btn text-white fw-bold px-4" style="background-color: #C80036;">Read More</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="card shadow border-0" style="background-color: lightblue; transform: skewX(3deg);">
+                    <div class="courses-item-inner p-4">
+                        <div class="d-flex justify-content-between mb-4">
+                            <div class="courses-icon-img p-3">
+                                <img src="icon2.PNG" class="img-fluid" alt="">
+                            </div>
+                            <div class="data-info">
+                                <div class="courses-trainer d-flex align-items-center mb-1">
+                                    <img src="client1.PNG" class="img-fluid me-2" style="width: 25px; height: 25px;" alt="">
+                                    <p class="mb-0">Paul Flavius</p>
+                                </div>
+                                <p class="mb-1">Date: Saturday</p>
+                                <p class="mb-0">Time: 06.00 - 07.00</p>
+                            </div>
+                        </div>
+                        <h5 class="fw-bold" style="color: #0C1844;">Personal Training</h5>
+                        <p class="fw-bold text-dark mt-3">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque tempora illo placeat.
+                        </p>
+                        <button class="btn text-white fw-bold px-4" style="background-color: #C80036;">Read More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- More Courses Button -->
+        <div class="text-center mt-5">
+            <button class="btn fw-bold text-white px-5 py-2" style="background-color: #C80036; transform: skewX(4deg);">
+                More Courses
+            </button>
+        </div>
+
+    </div>
+</div>
+
+    <!-- part6  -->
+  <div class="main-container py-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <h5 class="text-center fw-bold text-uppercase" style="color: #C80036;">Our Blogs</h5>
+        <h1 class="fw-bold display-5 text-center" style="color: #0C1844;">Check out our latest stories</h1>
+        <p class="text-center fw-bold mt-2" style="color: lightgray;">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur adipisci facilis cupiditate recusandae 
+          aperiam temporibus corporis itaque quis facere, numquam, ad culpa deserunt sint dolorem obcaecati hic.
+        </p>
+
+        <!-- Bootstrap Carousel -->
+        <div id="blogSlider" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500">
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div class="row justify-content-center mt-4">
+                <!-- card1 -->
+                <div class="col-md-4 col-sm-10 mb-4">
+                  <div class="card shadow border-0">
+                    <img class="img-fluid" src="body1.PNG" alt="Not Found">
+                    <div class="p-3">
+                      <h5 style="color: #0C1844;">31-Days Fitness Calender</h5>
+                      <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                      <button class="btn fw-bold w-100" style="background-color:#0C1844;color:#C80036;">Read More</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- card2 -->
+                <div class="col-md-4 col-sm-10 mb-4">
+                  <div class="card shadow border-0">
+                    <img class="img-fluid" src="body2.PNG" alt="Not Found">
+                    <div class="p-3">
+                      <h5 style="color: #0C1844;">At Home Ab Workout</h5>
+                      <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                      <button class="btn fw-bold w-100" style="background-color:#0C1844;color:#C80036;">Read More</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- card3 -->
+                <div class="col-md-4 col-sm-10 mb-4">
+                  <div class="card shadow border-0">
+                    <img class="img-fluid" src="body3.PNG" alt="Not Found">
+                    <div class="p-3">
+                      <h5 style="color: #0C1844;">Full Body Home Workout</h5>
+                      <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                      <button class="btn fw-bold w-100" style="background-color:#0C1844;color:#C80036;">Read More</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="row justify-content-center mt-4">
+                <!-- card4 -->
+                <div class="col-md-4 col-sm-10 mb-4">
+                  <div class="card shadow border-0">
+                    <img class="img-fluid" src="body4.PNG" alt="Not Found">
+                    <div class="p-3">
+                      <h5 style="color: #0C1844;">Work Your Butt Off</h5>
+                      <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                      <button class="btn fw-bold w-100" style="background-color:#0C1844;color:#C80036;">Read More</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- card5 -->
+                <div class="col-md-4 col-sm-10 mb-4">
+                  <div class="card shadow border-0">
+                    <img class="img-fluid" src="body5.PNG" alt="Not Found">
+                    <div class="p-3">
+                      <h5 style="color: #0C1844;">Stay Strong</h5>
+                      <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                      <button class="btn fw-bold w-100" style="background-color:#0C1844;color:#C80036;">Read More</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- card6 -->
+                <div class="col-md-4 col-sm-10 mb-4">
+                  <div class="card shadow border-0">
+                    <img class="img-fluid" src="body6.PNG" alt="Not Found">
+                    <div class="p-3">
+                      <h5 style="color: #0C1844;">Push Your Limits</h5>
+                      <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                      <button class="btn fw-bold w-100" style="background-color:#0C1844;color:#C80036;">Read More</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <h1 class="text-center fw-bold display-6 mt-5 pt-3" style="color:#C80036;">Build Your Body By Hardwork</h1>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+        <!-- part7 -->
+       <div class="main-container text-center text-white" 
+     style="background: url('background4.PNG') center/cover no-repeat; min-height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+
+    <!-- Heading -->
+    <h1 class="fw-bold display-3 px-3" style="text-shadow: 2px 2px 8px rgba(0,0,0,0.6);">
+        Explore Fitness Center
+    </h1>
+
+    <!-- Button -->
+    <div class="button mt-4">
+        <button class="btn fw-bold px-4 py-3 d-flex align-items-center justify-content-center mx-auto" 
+                style="background-color: #C80036; color:#0C1844; border-radius: 10px; transform: skew(-10deg);">
+            <img class="me-2" src="youtube.PNG" alt="YouTube" width="30" height="30">
+            <span style="transform: skew(10deg);">Watch Video</span>
+        </button>
+    </div>
+</div>
+
+
+        <!-- part8 -->
+       <div class="main-container ">
+  <div class="container">
+    <div class="text-center mb-4 ">
+      <h4 class="fw-bold" style="color: #C80036;">Our Trainer</h4>
+      <h1 class="fw-bold display-5" style="color: #0C1844;">Meet Our Amazing Team</h1>
+      <p class="fw-bold pt-3" style="color: lightgray;">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur adipisci facilis cupiditate recusandae
+        <br class="d-none d-md-block"> aperiam temporibus corporis itaque quis facere, numquam, ad culpa deserunt sint
+        <br class="d-none d-md-block"> dolorem autem obcaecati, ipsam mollitia hic.
+      </p>
+    </div>
+
+    <div class="row gy-4 justify-content-center">
+      <!-- Card 1 -->
+      <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+        <div class="card text-center border-0 shadow-lg trainer-card">
+          <img src="Trainer1.jpg" class="img-fluid" alt="Trainer 1">
+          <div class="card-body">
+            <h4 class="fw-bold" style="color:#0C1844;">Alexa</h4>
+            <p class="fw-bold text-white mb-2">Fitness Coach</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+        <div class="card text-center border-0 shadow-lg trainer-card">
+          <img src="trainer2.jpg" class="img-fluid" alt="Trainer 2">
+          <div class="card-body">
+            <h4 class="fw-bold" style="color:#0C1844;">Warner</h4>
+            <p class="fw-bold text-white mb-2">Bodybuilding Expert</p>
+           
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+        <div class="card text-center border-0 shadow-lg trainer-card">
+          <img src="trainer3.jpg" class="img-fluid" alt="Trainer 3">
+          <div class="card-body">
+            <h4 class="fw-bold" style="color:#0C1844;">Sammy</h4>
+            <p class="fw-bold text-white mb-2">Yoga Trainer</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+        <div class="card text-center border-0 shadow-lg trainer-card">
+          <img src="trainer4.jpg" class="img-fluid" alt="Trainer 4">
+          <div class="card-body">
+            <h4 class="fw-bold" style="color:#0C1844;">Albert</h4>
+            <p class="fw-bold text-white mb-2">Crossfit Trainer</p>
+           
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+                                  <!-- part9 -->
+         <div class="main-container "
+  style="background: url('background5.PNG'); background-position: center; background-repeat: no-repeat; background-size: cover; min-height: 100vh;">
+
+  <div class="container py-5">
+    <div class="text-center">
+      <h4 class="fw-bold" style="color: #C80036;">Testimonial</h4>
+      <h2 class="fw-bold display-5 text-white pt-2">What Our Customers Are Saying</h2>
+    </div>
+
+    <!-- Bootstrap Carousel -->
+    <div id="testimonialSlider" class="carousel slide mt-5" data-bs-ride="carousel" data-bs-interval="2500">
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active text-center text-white">
+          <img src="client3.jpg" class="rounded-circle mx-auto d-block testimonial-img mt-3" alt="Client 1">
+          <p class="fw-bold mt-4 px-3 px-md-5">
+            “Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex temporibus quos a asperiores necessitatibus
+            molestiae aspernatur cumque eveniet recusandae praesentium numquam totam inventore voluptatibus.”
+          </p>
+          <h3 class="fw-bold mt-3">Dayaan</h3>
+          <p class="fw-bold text-light">Fitness Enthusiast</p>
+          <img src="star.PNG" alt="Rating">
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item text-center text-white">
+          <img src="client2.jpg" class="rounded-circle mx-auto d-block testimonial-img mt-3" alt="Client 2">
+          <p class="fw-bold mt-4 px-3 px-md-5">
+            “Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex temporibus quos a asperiores necessitatibus
+            molestiae aspernatur cumque eveniet recusandae praesentium numquam totam inventore voluptatibus.”
+          </p>
+          <h3 class="fw-bold mt-3">Ramsha</h3>
+          <p class="fw-bold text-light">Yoga Trainer</p>
+          <img src="star.PNG" alt="Rating">
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item text-center text-white">
+          <img src="client4.jpg" class="rounded-circle mx-auto d-block testimonial-img mt-3" alt="Client 3">
+          <p class="fw-bold mt-4 px-3 px-md-5">
+            “Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex temporibus quos a asperiores necessitatibus
+            molestiae aspernatur cumque eveniet recusandae praesentium numquam totam inventore voluptatibus.”
+          </p>
+          <h3 class="fw-bold mt-3">Asma</h3>
+          <p class="fw-bold text-light">Athlete</p>
+          <img src="star.PNG" alt="Rating">
+        </div>
+      </div>
+
+      <!-- Carousel Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialSlider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialSlider" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</div>
+
+                                         <!-- Footer -->
+
+         <!-- Responsive Footer -->
+<div class="container-fluid footer py-5 " style="background-color: #0C1844;">
+  <div class="container py-5">
+    <!-- Subscribe Section -->
+    <div class="row g-4 mb-5 align-items-center text-center text-lg-start">
+      <div class="col-lg-7">
+        <div class="position-relative d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start" style="transform: skew(0deg);">
+          <input class="form-control border-0 w-100 py-3 pe-5 mb-3 mb-sm-0" type="text" placeholder="Email address to Subscribe">
+          <button type="button" class="py-2 px-4 ms-sm-3 text-white fw-bold" style="background-color: #C80036;">Subscribe</button>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center text-lg-end">
+        <img src="instagram.PNG" alt="Not Found" class="img-fluid" style="max-width: 150px;">
+      </div>
+    </div>
+
+    <!-- Footer Columns -->
+    <div class="row g-5 text-center text-md-start">
+      <!-- About -->
+      <div class="col-md-6 col-lg-6 col-xl-3">
+        <div class="footer-item">
+          <h4 class="text-white mb-4 fw-bold d-flex align-items-center justify-content-center justify-content-md-start">
+            <img src="logo.PNG" alt="Not Found" class="me-2" style="max-width: 40px;"> Fitness
+          </h4>
+          <p class="p-1 text-white fw-bold">
+            Dolor amet sit justo amet elitr clita ipsum elitr est. Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit consectetur adipiscing elit.
+          </p>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-6 col-lg-6 col-xl-3">
+        <div class="footer-item">
+          <h4 class="text-white fw-bold">Quick Links</h4>
+          <ul class="list-unstyled mt-3">
+            <li class="fw-bold text-white">Home</li>
+            <li class="fw-bold text-white">About Us</li>
+            <li class="fw-bold text-white">Our Courses</li>
+            <li class="fw-bold text-white">Our Features</li>
+            <li class="fw-bold text-white">Our Blogs & News</li>
+            <li class="fw-bold text-white">Testimonial</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-6 col-lg-6 col-xl-3">
+        <div class="footer-item">
+          <h4 class="text-white fw-bold pb-4">Contact Info</h4>
+          <div class="row g-3">
+            <div class="col-12 d-flex align-items-start">
+              <img class="me-2" src="location.PNG" alt="Not Found" style="width: 25px;">
+              <div>
+                <h5 class="text-white mb-1">Address</h5>
+                <p class="text-white mb-0">123 Street, New York</p>
+              </div>
+            </div>
+            <div class="col-12 d-flex align-items-start">
+              <img class="me-2" src="mail.PNG" alt="Not Found" style="width: 25px;">
+              <div>
+                <h5 class="text-white mb-1">Mail Us</h5>
+                <p class="text-white mb-0">info@example.com</p>
+              </div>
+            </div>
+            <div class="col-12 d-flex align-items-start">
+              <img class="me-2" src="phone1.PNG" alt="Not Found" style="width: 25px;">
+              <div>
+                <h5 class="text-white mb-1">Telephone</h5>
+                <p class="text-white mb-0">(+012) 3456 7890 123</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Work -->
+      <div class="col-md-6 col-lg-6 col-xl-3">
+        <div class="footer-item">
+          <h4 class="text-white mb-4 fw-bold">Recent Work</h4>
+          <div class="row g-2 justify-content-center">
+            <img src="gallery.PNG" alt="Not Found" class="img-fluid rounded">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <hr class="my-4" style="color: white;">
+    <p class="text-center text-white mb-0">© 2025 Fitness Center. All Rights Reserved.</p>
+  </div>
+</div>
+
+ <!-- end footer -->
+              
+<div class="container-fluid py-4" style="background-color: #0C1844;">
+  <div class="container">
+    <div class="row align-items-center text-center text-md-start">
+      <!-- Left Logo -->
+      <div class="col-12 col-md-6 mb-3 mb-md-0 d-flex justify-content-center justify-content-md-start">
+        <img src="Site.PNG" alt="Not Found" class="img-fluid" style="max-width: 280px;">
+      </div>
+
+      <!-- Right Logo -->
+      <div class="col-12 col-md-6 d-flex justify-content-center justify-content-md-end">
+        <img src="Html.PNG" alt="Not Found" class="img-fluid" style="max-width: 380px;">
+      </div>
+    </div>
+  </div>
+</div>
+
+       
+
+
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
